@@ -1,0 +1,65 @@
+{
+  "name": "magpie-plugin-apifuli-penguin",
+  "version": "0.2.0",
+  "description": "合一插件：Penguin Go（go.penguin.ooo）+ AI福利站（apifuli.com）双供应商，各带登录、每日签到与模型列表",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "smoke": "node scripts/smoke.mjs",
+    "icon": "node scripts/make-icon.mjs"
+  },
+  "files": [
+    "src/index.mjs",
+    "src/penguin.mjs",
+    "src/penguin-client.mjs",
+    "src/penguin-models.mjs",
+    "src/penguin-browser.mjs",
+    "src/mmsp.mjs",
+    "src/apifuli.mjs",
+    "src/apifuli-client.mjs",
+    "src/apifuli-models.mjs",
+    "src/apifuli-browser.mjs",
+    "src/history.mjs",
+    "src/turn-limits.mjs",
+    "src/stream-limits.mjs",
+    "src/icon-penguin.png",
+    "src/icon-apifuli.jpg",
+    "scripts/smoke.mjs",
+    "README.md"
+  ],
+  "license": "MIT",
+  "author": "小学徒",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1312989728/magpie-plugin-apifuli-penguin.git"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "openai-responses",
+    "daily-checkin",
+    "penguin",
+    "penguin-go",
+    "apifuli",
+    "checkin"
+  ],
+  "magpie": {
+    "icon": "src/icon-penguin.png",
+    "name": "Penguin Go + AI福利站",
+    "summary": {
+      "zh": "合一插件：Penguin Go（浏览器 OAuth / API Key）与 AI福利站（账号密码 / 浏览器 / 网页令牌 / API Key），各自每日签到、余额与模型列表。",
+      "en": "Combined plugin: Penguin Go (browser OAuth or API key) and AI福利站 (email/password, browser, web token or API key), each with daily check-in, balance and model list."
+    },
+    "maxConcurrency": 4,
+    "options": {
+      "historyPacking": true,
+      "probeToolSupport": false,
+      "userAgent": "",
+      "createKeysOnLogin": true
+    }
+  }
+}
