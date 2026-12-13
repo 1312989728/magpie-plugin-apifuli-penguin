@@ -9,6 +9,14 @@
 
 ## 安装
 
+从 GitHub 安装（推荐，公开仓库）：
+
+```powershell
+magpie plugin add github:1312989728/magpie-plugin-apifuli-penguin
+```
+
+或从本地目录安装：
+
 ```powershell
 & "D:\Program Files (x86)\magpie\magpie.exe" plugin add "I:\02AIing\magpie-plugin-apifuli-penguin"
 ```
